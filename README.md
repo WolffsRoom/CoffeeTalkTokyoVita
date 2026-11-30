@@ -8,9 +8,9 @@
 *An unofficial native Unity backport by **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/CoffeeTalkTokyoVita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
-<a href="https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases"><img src="https://img.shields.io/badge/RELEASE-COMING%20SOON-orange?style=for-the-badge&logo=github" alt="Public release: coming soon"></a>
+<a href="https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/CoffeeTalkTokyoVita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <br>
-<img src="https://img.shields.io/badge/DEMO-v0.33-brightgreen?style=for-the-badge" alt="Internal demo v0.33">
+<img src="https://img.shields.io/badge/DEMO-v0.33-brightgreen?style=for-the-badge" alt="Public demo v0.33">
 <img src="https://img.shields.io/badge/FULL-v0.4-ffc107?style=for-the-badge" alt="Internal full v0.4">
 <img src="https://img.shields.io/badge/STATE-DEMO%20PLAYABLE-brightgreen?style=for-the-badge" alt="Demo playable">
 <br>
@@ -40,13 +40,13 @@ In the longer term, I would like to bring the entire Coffee Talk series to PS Vi
 
 The free Demo is based on the original [Coffee Talk Tokyo Demo on Steam](https://store.steampowered.com/app/3606110/). It introduces the cafe, characters and brewing system, covering the first day and part of the second day of the story.
 
-| Edition | Internal version | Title ID | Status |
+| Edition | Version | Title ID | Status |
 |---|---|---|---|
-| **Free Demo** | **v0.33** | CTTK01001 | Playable on physical PS Vita. Latest build packaged with the manual, pending final device validation |
+| **Free Demo** | **[v0.33](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases/tag/v0.33)** | CTTK01001 | Public release for PS Vita, with the Barista Handbook included. Performance and compatibility work is ongoing. |
 | **Full Game** | **v0.4** | CTTK02001 | Separate backport in development. Campaign, Endless Mode and save compatibility require further testing |
 
 > [!IMPORTANT]
-> The versions above are internal builds, not public releases. The free Demo will be announced through Wolff's Store and GitHub Releases when ready. There is no public Full game download. No release date or completion percentage is being promised.
+> The free Demo is now available on [GitHub Releases](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases/latest). The Full edition remains in development and is not available for download.
 
 ### Demo-to-Full progression
 
