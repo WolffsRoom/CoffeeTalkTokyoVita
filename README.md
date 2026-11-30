@@ -157,6 +157,11 @@ DEV MODE is primarily intended for development and regression testing. For a nor
 </table>
 </div>
 
+<div align="center">
+  <a href="assets/manual/handbook-en.gif"><img src="assets/manual/handbook-en.gif" width="720" alt="Animated preview of the English Barista Handbook"></a>
+  <p><sub>Barista Handbook - English preview</sub></p>
+</div>
+
 The **Barista Handbook** is an unofficial, 38-page digital manual created for the Vita port. It includes a guide to drinks, story-day routes, endings and original-game achievements. It contains spoilers for the Full game.
 
 - English and Brazilian Portuguese editions.
