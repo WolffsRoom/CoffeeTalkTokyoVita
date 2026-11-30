@@ -86,17 +86,17 @@ The Full edition is designed to import compatible progress into a vacant profile
 
 | Input | General gameplay |
 |---|---|
-| D-pad / left analog stick | Navigate menus, select ingredients and scroll supported lists |
-| Cross (X) | Confirm, interact and advance dialogue |
-| Circle | Cancel / go back |
-| Square | Open the smartphone during dialogue; change hot/cold selection when available during brewing |
-| Triangle | Open dialogue history; close it when already open |
-| L | Toggle auto-dialogue |
-| R (hold) | Fast-forward dialogue when enabled |
-| SELECT | Open inventory during supported story gameplay; context-sensitive actions in other screens |
-| START | Pause / options; exit prompt from the main menu |
-| Right analog stick | Move the camera where supported |
-| Front touchscreen | Interact directly with the UI and use supported touch gestures |
+| <img src="assets/glyphs/PS4UpArrow.png" alt="D-pad Up" height="24"> <img src="assets/glyphs/PS4DownArrow.png" alt="D-pad Down" height="24"> <img src="assets/glyphs/PS4LeftArrow.png" alt="D-pad Left" height="24"> <img src="assets/glyphs/PS4RightArrow.png" alt="D-pad Right" height="24"> / <img src="assets/glyphs/PS4LThumbstick.png" alt="Left analog stick" height="24"> | Navigate menus, select ingredients and scroll supported lists |
+| <img src="assets/glyphs/PS4X.png" alt="Cross (X)" height="24"> | Confirm, interact and advance dialogue |
+| <img src="assets/glyphs/PS4Circle.png" alt="Circle" height="24"> | Cancel / go back |
+| <img src="assets/glyphs/PS4Square.png" alt="Square" height="24"> | Open the smartphone during dialogue; change hot/cold selection when available during brewing |
+| <img src="assets/glyphs/PS4Triangle.png" alt="Triangle" height="24"> | Open dialogue history; close it when already open |
+| <img src="assets/glyphs/PS4L1.png" alt="L" height="24"> | Toggle auto-dialogue |
+| <img src="assets/glyphs/PS4R1.png" alt="R" height="24"> (hold) | Fast-forward dialogue when enabled |
+| <img src="assets/glyphs/PS4Select_New.png" alt="SELECT" height="24"> | Open inventory during supported story gameplay; context-sensitive actions in other screens |
+| <img src="assets/glyphs/PS4Pause_New.png" alt="START" height="24"> | Pause / options; exit prompt from the main menu |
+| <img src="assets/glyphs/PS4RThumbstick.png" alt="Right analog stick" height="24"> | Move the camera where supported |
+| <img src="assets/glyphs/PS4Touch.png" alt="Front touchscreen" height="24"> | Interact directly with the UI and use supported touch gestures |
 </div>
 
 > [!NOTE]
@@ -109,15 +109,15 @@ The Full edition is designed to import compatible progress into a vacant profile
     
 | Input | Action |
 |---|---|
-| Left analog stick | Move the cursor |
-| Square (hold) / touchscreen | Pour, etch or apply the selected stencil |
-| D-pad Up | Pour milk |
-| D-pad Left | Etch / smudge |
-| D-pad Down | Stencils |
-| D-pad Right | Reverse flow |
-| L / R (hold) | Rotate the cup |
-| Triangle | Clear the drawing |
-| Cross (X) | Serve |
+| <img src="assets/glyphs/PS4LThumbstick.png" alt="Left analog stick" height="24"> | Move the cursor |
+| <img src="assets/glyphs/PS4Square.png" alt="Square" height="24"> (hold) / <img src="assets/glyphs/PS4Touch.png" alt="Front touchscreen" height="24"> | Pour, etch or apply the selected stencil |
+| <img src="assets/glyphs/PS4UpArrow.png" alt="D-pad Up" height="24"> | Pour milk |
+| <img src="assets/glyphs/PS4LeftArrow.png" alt="D-pad Left" height="24"> | Etch / smudge |
+| <img src="assets/glyphs/PS4DownArrow.png" alt="D-pad Down" height="24"> | Stencils |
+| <img src="assets/glyphs/PS4RightArrow.png" alt="D-pad Right" height="24"> | Reverse flow |
+| <img src="assets/glyphs/PS4L1.png" alt="L" height="24"> / <img src="assets/glyphs/PS4R1.png" alt="R" height="24"> (hold) | Rotate the cup |
+| <img src="assets/glyphs/PS4Triangle.png" alt="Triangle" height="24"> | Clear the drawing |
+| <img src="assets/glyphs/PS4X.png" alt="Cross (X)" height="24"> | Serve |
 
 </div>
 
@@ -255,7 +255,8 @@ CoffeeTalkTokyoVita/
 │   ├── controls.png
 │   ├── glyphs/
 │   │   ├── select.png
-│   │   └── start.png
+│   │   ├── start.png
+│   │   └── PS4*.png (control glyphs)
 │   └── manual/
 │       ├── cover-en.png
 │       ├── cover-ptbr.png
