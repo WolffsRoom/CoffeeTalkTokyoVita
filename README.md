@@ -1,12 +1,11 @@
 <div align="center">
+    <a href="assets/vita-screen.png"><img src="assets/vita-screen.png" alt="Coffee Talk Tokyo on PlayStation Vita" width="900"></a>
 
-<img src="https://github.com/user-attachments/assets/f0e9902a-68a0-4cb0-9854-643064db10a3" alt="Coffee Talk Tokyo" width="320">
+[**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases) · [**Report an issue**](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/3161220/)
 
 # Coffee Talk Tokyo Vita
-
-*Every cup holds a story. Now, on PlayStation Vita.*
-
-An unofficial native Unity backport by **Wolff's Room**.
+*Every cup holds a story. Now, on PlayStation Vita.* <br>
+*An unofficial native Unity backport by **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/CoffeeTalkTokyoVita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <a href="https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases"><img src="https://img.shields.io/badge/RELEASE-COMING%20SOON-orange?style=for-the-badge&logo=github" alt="Public release: coming soon"></a>
@@ -19,14 +18,6 @@ An unofficial native Unity backport by **Wolff's Room**.
 <img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita">
 <img src="https://img.shields.io/badge/ENGINE-UNITY%202017-222222?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 2017">
 <br>
-<img src="https://img.shields.io/badge/BUILD-NATIVE%20IL2CPP-555555?style=for-the-badge" alt="Native IL2CPP">
-<img src="https://img.shields.io/badge/STATUS-WORK%20IN%20PROGRESS-ffc107?style=for-the-badge" alt="Work in progress">
-<img src="https://img.shields.io/badge/MANUAL-EN%20%2F%20PT--BR-795548?style=for-the-badge" alt="Manual: English and Brazilian Portuguese">
-
-[**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases) · [**Report an issue**](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/3161220/)
-
-<a href="assets/vita-screen.png"><img src="assets/vita-screen.png" alt="Coffee Talk Tokyo on PlayStation Vita" width="900"></a>
-
 </div>
 
 ---
@@ -47,16 +38,12 @@ In the longer term, I would like to bring the entire Coffee Talk series to PS Vi
 
 ## About the demo
 
-<div align="center">
-<a href="assets/demo-cover.png"><img src="assets/demo-cover.png" width="720" alt="Coffee Talk Tokyo Vita Demo"></a>
-</div>
-
 The free Demo is based on the original [Coffee Talk Tokyo Demo on Steam](https://store.steampowered.com/app/3606110/). It introduces the cafe, characters and brewing system, covering the first day and part of the second day of the story.
 
 | Edition | Internal version | Title ID | Status |
 |---|---|---|---|
-| **Free Demo** | **v0.33** | CTTK01001 | Playable on physical PS Vita; latest build packaged with the manual, pending final device validation |
-| **Full Game** | **v0.4** | CTTK02001 | Separate backport in development; campaign, Endless Mode and save compatibility require further testing |
+| **Free Demo** | **v0.33** | CTTK01001 | Playable on physical PS Vita. Latest build packaged with the manual, pending final device validation |
+| **Full Game** | **v0.4** | CTTK02001 | Separate backport in development. Campaign, Endless Mode and save compatibility require further testing |
 
 > [!IMPORTANT]
 > The versions above are internal builds, not public releases. The free Demo will be announced through Wolff's Store and GitHub Releases when ready. There is no public Full game download. No release date or completion percentage is being promised.
@@ -95,7 +82,7 @@ The Full edition is designed to import compatible progress into a vacant profile
 
 <div align="center">
 <a href="assets/controls.png"><img src="assets/controls.png" alt="PS Vita control layout" width="960"></a>
-</div>
+
 
 | Input | General gameplay |
 |---|---|
@@ -110,11 +97,16 @@ The Full edition is designed to import compatible progress into a vacant profile
 | START | Pause / options; exit prompt from the main menu |
 | Right analog stick | Move the camera where supported |
 | Front touchscreen | Interact directly with the UI and use supported touch gestures |
+</div>
 
-Shoulder buttons also switch between brewing and the smartphone, or navigate pages where applicable. Controls are context-sensitive, and the on-screen prompts show the available actions.
+> [!NOTE]
+> Shoulder buttons also switch between brewing and the smartphone, or navigate pages where applicable. Controls are context-sensitive, and the on-screen prompts show the available actions.
+
 
 ### Latte Art
 
+<div align="center">
+    
 | Input | Action |
 |---|---|
 | Left analog stick | Move the cursor |
@@ -127,19 +119,21 @@ Shoulder buttons also switch between brewing and the smartphone, or navigate pag
 | Triangle | Clear the drawing |
 | Cross (X) | Serve |
 
+</div>
+
 ## Custom Vita glyphs
 
 Two new pixel-art controller glyphs were drawn specifically for this port to match the visual language of the original UI and the physical buttons on the Vita.
 
 <table align="center">
 <tr>
-<td align="center"><img src="assets/glyphs/select.png" width="92" alt="Custom SELECT glyph"><br><b>SELECT</b></td>
-<td align="center"><img src="assets/glyphs/start.png" width="112" alt="Custom START glyph"><br><b>START</b></td>
+<td align="center"><img src="assets/glyphs/select.png" width="32" alt="Custom SELECT glyph"><br><b>SELECT</b></td>
+<td align="center"><img src="assets/glyphs/start.png" width="32" alt="Custom START glyph"><br><b>START</b></td>
 </tr>
 <tr><td align="center">Replaces the original mapped trigger prompt where applicable.</td><td align="center">Identifies pause and options.</td></tr>
 </table>
 
-The glyphs were integrated into the game's controller icon resources. Their in-game scale was increased by 30% in Demo v0.32 for improved readability, while the main menu retains its original scale.
+The glyphs were integrated into the game's controller icon resources.
 
 ## Extra options
 
@@ -171,10 +165,6 @@ The **Barista Handbook** is an unofficial, 38-page digital manual created for th
 - Included in the Demo v0.33 VPK under <code>sce_sys/manual/</code>, with integration prepared for the next Full build.
 
 To view the manual, open the game's LiveArea and select the manual icon. The packaged page files have passed integrity checks; on-device viewer validation remains pending.
-
-<div align="center">
-<a href="assets/manual/contents-en.png"><img src="assets/manual/contents-en.png" width="480" alt="Preview of the Barista Handbook"></a>
-</div>
 
 The handbook covers original-game achievements; this does not imply PSN trophy support in the Vita port. Guide references are listed in [Credits](#credits).
 
@@ -350,9 +340,8 @@ These community guides were used as references when preparing the unofficial han
 
 **ChatGPT Plus (OpenAI)** was used as an AI-assisted development tool during the creation of this unofficial port.
 
-AI assistance contributed to code analysis, compatibility research, scripting, troubleshooting, debugging, optimization proposals, documentation and handbook preparation. Development decisions, project integration, hardware testing and publication remain the responsibility of Wolff's Room. AI-generated suggestions and code are subject to verification, and remaining issues are documented openly.
+AI assistance contributed to code analysis, compatibility research, scripting, troubleshooting, debugging, optimization proposals, documentation and handbook preparation. Development decisions, project integration, hardware testing and publication remain the my responsibility. AI-generated suggestions and code are subject to verification, and remaining issues are documented openly.
 
-This notice refers to the porting process, not the creation of the original Coffee Talk Tokyo game. ChatGPT and OpenAI are not the original game's developers or publishers and do not sponsor or endorse this project.
 
 ## Disclaimer
 
@@ -364,8 +353,14 @@ This repository is a lightweight public project page, not a distribution of the 
 
 ---
 
-*Wolff's Room · Made for fans, by fans.*
-
-**Every cup holds a story.**
-
 </div>
+
+<div align="center" style="background-color: #000000; border: 2px solid #ffffff; border-radius: 12px; padding: 20px; color: #ffffff;">
+
+  <a href="https://wolffsroom.github.io/WolffsRoomSite/">
+    <img src="https://github.com/user-attachments/assets/57c4ecdc-c759-41d9-9105-6c10487aad6b" alt="Wolff's Room" width="140">
+  </a>
+
+  <p>
+    <b>Wolff's Room</b>
+  </p>
