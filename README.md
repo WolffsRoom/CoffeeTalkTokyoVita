@@ -76,7 +76,7 @@ The Full edition is designed to import compatible progress into a vacant profile
 </tr>
 </table>
 
-<sub>Development captures at 960 × 544. Some screenshots are from earlier builds; UI details and features may differ in the latest version.</sub>
+<sub>Development captures at 960 × 544. Some screenshots are from earlier builds. UI details and features may differ in the latest version.</sub>
 
 ## Controls
 
@@ -89,12 +89,12 @@ The Full edition is designed to import compatible progress into a vacant profile
 | <img src="assets/glyphs/PS4UpArrow.png" alt="D-pad Up" height="24"> <img src="assets/glyphs/PS4DownArrow.png" alt="D-pad Down" height="24"> <img src="assets/glyphs/PS4LeftArrow.png" alt="D-pad Left" height="24"> <img src="assets/glyphs/PS4RightArrow.png" alt="D-pad Right" height="24"> / <img src="assets/glyphs/PS4LThumbstick.png" alt="Left analog stick" height="24"> | Navigate menus, select ingredients and scroll supported lists |
 | <img src="assets/glyphs/PS4X.png" alt="Cross (X)" height="24"> | Confirm, interact and advance dialogue |
 | <img src="assets/glyphs/PS4Circle.png" alt="Circle" height="24"> | Cancel / go back |
-| <img src="assets/glyphs/PS4Square.png" alt="Square" height="24"> | Open the smartphone during dialogue; change hot/cold selection when available during brewing |
-| <img src="assets/glyphs/PS4Triangle.png" alt="Triangle" height="24"> | Open dialogue history; close it when already open |
+| <img src="assets/glyphs/PS4Square.png" alt="Square" height="24"> | Open the smartphone during dialogue. Change hot/cold selection when available during brewing |
+| <img src="assets/glyphs/PS4Triangle.png" alt="Triangle" height="24"> | Open dialogue history. Close it when already open |
 | <img src="assets/glyphs/PS4L1.png" alt="L" height="24"> | Toggle auto-dialogue |
 | <img src="assets/glyphs/PS4R1.png" alt="R" height="24"> (hold) | Fast-forward dialogue when enabled |
-| <img src="assets/glyphs/PS4Select_New.png" alt="SELECT" height="24"> | Open inventory during supported story gameplay; context-sensitive actions in other screens |
-| <img src="assets/glyphs/PS4Pause_New.png" alt="START" height="24"> | Pause / options; exit prompt from the main menu |
+| <img src="assets/glyphs/PS4Select_New.png" alt="SELECT" height="24"> | Open inventory during supported story gameplay, with context-sensitive actions in other screens |
+| <img src="assets/glyphs/PS4Pause_New.png" alt="START" height="24"> | Pause / options. Exit prompt from the main menu |
 | <img src="assets/glyphs/PS4RThumbstick.png" alt="Right analog stick" height="24"> | Move the camera where supported |
 | Touchscreen | Interact directly with the UI and use supported touch gestures |
 </div>
@@ -164,9 +164,9 @@ The **Barista Handbook** is an unofficial, 38-page digital manual created for th
 - Designed for the PS Vita LiveArea manual viewer.
 - Included in the Demo v0.33 VPK under <code>sce_sys/manual/</code>, with integration prepared for the next Full build.
 
-To view the manual, open the game's LiveArea and select the manual icon. The packaged page files have passed integrity checks; on-device viewer validation remains pending.
+To view the manual, open the game's LiveArea and select the manual icon. The packaged page files have passed integrity checks. On-device viewer validation remains pending.
 
-The handbook covers original-game achievements; this does not imply PSN trophy support in the Vita port. Guide references are listed in [Credits](#credits).
+The handbook covers original-game achievements. This does not imply PSN trophy support in the Vita port. Guide references are listed in [Credits](#credits).
 
 ## Port-specific changes
 
@@ -187,9 +187,9 @@ The handbook covers original-game achievements; this does not imply PSN trophy s
 
 | Demo | Highlights |
 |---|---|
-| **v0.33** | Manual integration; TMP source-index mapping; deferred dialogue-history updates; reduced fade and telemetry allocations |
-| **v0.32** | Larger START/SELECT glyphs; reusable text buffers; optimized dialogue sounds and portrait rendering |
-| **v0.31** | Lightweight fluid dynamics for Latte Art; object pooling; frame-time percentiles; staged exit handling |
+| **v0.33** | Manual integration, TMP source-index mapping, deferred dialogue-history updates, reduced fade and telemetry allocations |
+| **v0.32** | Larger START/SELECT glyphs, reusable text buffers, optimized dialogue sounds and portrait rendering |
+| **v0.31** | Lightweight fluid dynamics for Latte Art, object pooling, frame-time percentiles, staged exit handling |
 | **v0.30** | Direct 2D Latte Art rendering instead of the expensive auxiliary fluid camera |
 | **v0.29** | Latte Art collision crash fixes and initial Demo-to-Full transfer support |
 
@@ -317,23 +317,23 @@ Use [GitHub Issues](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/issues). R
 
 ### Original game
 
-- **Chorus Worldwide Games and Toge Productions** — original development of Coffee Talk Tokyo.
-- **Chorus Worldwide Games** — original publisher.
-- **The original Coffee Talk Tokyo development team** — writing, character design, artwork, music, sound, localization and the original gameplay experience.
+- **Chorus Worldwide Games and Toge Productions** - original development of Coffee Talk Tokyo.
+- **Chorus Worldwide Games** - original publisher.
+- **The original Coffee Talk Tokyo development team** - writing, character design, artwork, music, sound, localization and the original gameplay experience.
 
 Please support the creators by purchasing the [official game on Steam](https://store.steampowered.com/app/3161220/).
 
 ### PS Vita adaptation
 
-- **Wolff's Room** — unofficial port, technical adaptation, compatibility work, Vita-specific controls, interface and glyph artwork, LiveArea design, testing and handbook preparation.
-- **PS Vita homebrew community** — knowledge, documentation, tools, testing and continued support for the platform.
-- **Unity and the original middleware/tool developers** — the engine, libraries and development technologies that made this project possible.
+- **Wolff's Room** - unofficial port, technical adaptation, compatibility work, Vita-specific controls, interface and glyph artwork, LiveArea design, testing and handbook preparation.
+- **PS Vita homebrew community** - knowledge, documentation, tools, testing and continued support for the platform.
+- **Unity and the original middleware/tool developers** - the engine, libraries and development technologies that made this project possible.
 
 ### Handbook references
 
-- [The Wayside — Coffee Talk Tokyo trophy guide](https://thewayside.no/guides/trophies/coffee-talk-tokyo)
-- [GAMES.GG — Best drinks guide](https://games.gg/coffee-talk-tokyo/guides/coffee-talk-tokyo-best-drinks-guide/)
-- [Bonus Action — Walkthrough and drink recipes](https://bonus-action.com/guides/coffee-talk-tokyo-complete-walkthrough-all-drink-recipes-faq/)
+- [The Wayside - Coffee Talk Tokyo trophy guide](https://thewayside.no/guides/trophies/coffee-talk-tokyo)
+- [GAMES.GG - Best drinks guide](https://games.gg/coffee-talk-tokyo/guides/coffee-talk-tokyo-best-drinks-guide/)
+- [Bonus Action - Walkthrough and drink recipes](https://bonus-action.com/guides/coffee-talk-tokyo-complete-walkthrough-all-drink-recipes-faq/)
 
 These community guides were used as references when preparing the unofficial handbook. Routes and achievement requirements may need further verification in the Vita version.
 
@@ -348,7 +348,7 @@ AI assistance contributed to code analysis, compatibility research, scripting, t
 
 Coffee Talk Tokyo and its original artwork, characters, music, dialogue and other game content belong to their respective rights holders.
 
-This repository is a lightweight public project page, not a distribution of the proprietary Unity source project, commercial game data or licensed SDK files. The project is independent and unofficial; it is not affiliated with or endorsed by Chorus Worldwide Games, Toge Productions, Sony Interactive Entertainment or Unity.
+This repository is a lightweight public project page, not a distribution of the proprietary Unity source project, commercial game data or licensed SDK files. The project is independent and unofficial. It is not affiliated with or endorsed by Chorus Worldwide Games, Toge Productions, Sony Interactive Entertainment or Unity.
 
 <div align="center">
 
