@@ -83,7 +83,6 @@ The Full edition is designed to import compatible progress into a vacant profile
 <div align="center">
 <a href="assets/controls.png"><img src="assets/controls.png" alt="PS Vita control layout" width="960"></a>
 
-
 | Input | General gameplay |
 |---|---|
 | <img src="assets/glyphs/PS4UpArrow.png" alt="D-pad Up" height="24"> <img src="assets/glyphs/PS4DownArrow.png" alt="D-pad Down" height="24"> <img src="assets/glyphs/PS4LeftArrow.png" alt="D-pad Left" height="24"> <img src="assets/glyphs/PS4RightArrow.png" alt="D-pad Right" height="24"> / <img src="assets/glyphs/PS4LThumbstick.png" alt="Left analog stick" height="24"> | Navigate menus, select ingredients and scroll supported lists |
@@ -148,6 +147,22 @@ DEV MODE is primarily intended for development and regression testing. For a nor
 
 ## Barista Handbook
 
+The **Barista Handbook** is an unofficial, 38-page digital manual created for the Vita port. It includes a guide to drinks, story-day routes, endings and original-game achievements. It contains spoilers for the Full game.
+
+<div align="center">
+  <a href="assets/manual/handbook-en.gif"><img src="assets/manual/handbook-en.gif" width="720" alt="Animated preview of the English Barista Handbook"></a>
+  <p><sub>Barista Handbook - English preview</sub></p>
+</div>
+
+
+
+- English and Brazilian Portuguese editions.
+- Native 960 × 544 page artwork.
+- Designed for the PS Vita LiveArea manual viewer.
+- Included in the Demo v0.33 VPK under <code>sce_sys/manual/</code>, with integration prepared for the next Full build.
+
+To view the manual, open the game's LiveArea and select the manual icon. The packaged page files have passed integrity checks. On-device viewer validation remains pending.
+
 <div align="center">
 <table>
 <tr>
@@ -156,20 +171,6 @@ DEV MODE is primarily intended for development and regression testing. For a nor
 </tr>
 </table>
 </div>
-
-<div align="center">
-  <a href="assets/manual/handbook-en.gif"><img src="assets/manual/handbook-en.gif" width="720" alt="Animated preview of the English Barista Handbook"></a>
-  <p><sub>Barista Handbook - English preview</sub></p>
-</div>
-
-The **Barista Handbook** is an unofficial, 38-page digital manual created for the Vita port. It includes a guide to drinks, story-day routes, endings and original-game achievements. It contains spoilers for the Full game.
-
-- English and Brazilian Portuguese editions.
-- Native 960 × 544 page artwork.
-- Designed for the PS Vita LiveArea manual viewer.
-- Included in the Demo v0.33 VPK under <code>sce_sys/manual/</code>, with integration prepared for the next Full build.
-
-To view the manual, open the game's LiveArea and select the manual icon. The packaged page files have passed integrity checks. On-device viewer validation remains pending.
 
 The handbook covers original-game achievements. This does not imply PSN trophy support in the Vita port. Guide references are listed in [Credits](#credits).
 
