@@ -30,19 +30,56 @@ My longer-term ambition is to bring the **Coffee Talk series** to PS Vita. Start
 
 ## Development status
 
-| Edition | Current status |
-|---|---|
-| **Free Demo** | Already reached gameplay on real PS Vita; fixes, controls, visual review and optimization still in progress before public release |
-| **Full Game** | Separate, longer-term backport; requires substantially more compatibility work and testing before a public release |
+| Edition | Latest internal build | Current status |
+|---|---|---|
+| **Free Demo** | **v0.33** | Playable on real PS Vita hardware; latest build compiled successfully and is undergoing final compatibility and performance testing |
+| **Full Game** | **v0.4** | Separate backport in development; campaign, Endless Mode and save compatibility still require further testing |
 
-**The free demo is not a confirmed public release yet.** A downloadable build will appear on [Releases](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases) when it's ready, with an announcement on Wolff's Store. The Full edition is **not ready for download**.
+> [!IMPORTANT]
+> These are internal development builds, not public releases. The free demo will be available through [Releases](https://github.com/WolffsRoom/CoffeeTalkTokyoVita/releases) and Wolff's Store once it is ready. The Full edition is not available for download.
+
+## Features and progress
+
+- Native PS Vita rendering at **960 × 544**, using Unity 2017 and IL2CPP rather than PC emulation.
+- Physical controls, touchscreen input, PlayStation button prompts and the Vita on-screen keyboard for entering the barista's name.
+- Story dialogue, newspaper screens, drink preparation, smartphone interface and dialogue history.
+- Reworked Latte Art for Vita, with milk flow, etching, rotation, reverse flow and the original stencil masks. Its lightweight fluid simulation is an adaptation of the original physics.
+- Custom Wolff's Room startup and loading presentation, alongside dedicated LiveArea artwork.
+- Optimized texture formats, font atlases, audio streaming, dialogue rendering, background animations and memory management.
+- VSync and development diagnostics, with ongoing frame-time optimization targeting stable 30 FPS and up to 60 FPS where possible.
+
+### In-game manual
+
+A dedicated **38-page digital manual** in English and Brazilian Portuguese has been integrated into the Demo v0.33 VPK. It is packaged under `sce_sys/manual/` for access through the Vita's LiveArea manual viewer.
+
+The same manual is prepared for the next Full build. On-device manual viewer validation is still pending.
+
+### Demo-to-Full save transfer
+
+An experimental shared-save system is being developed so players can carry their demo progress into the Full edition without starting over.
+
+The Demo exports supported checkpoints and profile data to a shared storage directory. The Full edition imports the data into an empty profile slot without overwriting existing saves. The intended continuation point after completing the Demo is mapped to the corresponding dialogue in the Full campaign.
+
+End-to-end validation on real hardware is still in progress. Back up your save data before testing development builds.
+
+## Recent development changes
+
+| Demo version | Highlights |
+|---|---|
+| **v0.33** | Digital manual integration, improved TextMeshPro character mapping, deferred dialogue-history layout updates and reduced temporary allocations |
+| **v0.32** | Larger START and SELECT prompts in gameplay, optimized dialogue vertex updates, audio playback and portrait rendering |
+| **v0.31** | Lightweight fluid dynamics for Latte Art, background object pooling, staged game-exit handling and frame-time diagnostics |
+| **v0.30** | Direct 2D Latte Art rendering, removing the costly auxiliary fluid camera |
+| **v0.29** | Latte Art crash fixes and initial Demo-to-Full checkpoint transfer support |
 
 ### Current focus
 
-- Unity 2017 compatibility for scenes, scripts, sprites, UI, shaders, audio and video.
-- PlayStation Vita controls, touchscreen input, on-screen keyboard, and save behavior.
-- Rendering fixes, performance tuning, and memory use.
-- Regression testing on Vita hardware and in development builds.
+- Stabilizing frame times during dialogue, brewing, character loading and UI transitions.
+- Reducing unnecessary Canvas rebuilds, Spine animation overhead and memory allocations within Unity/IL2CPP.
+- Validating the newest Demo build, LiveArea manual and game-exit behavior on physical Vita hardware.
+- Continuing Full campaign and Endless Mode compatibility work, including Demo save import.
+
+Performance varies by scene. A locked 60 FPS experience is a development goal, not a current guarantee. No new external performance plugins are required by the recent optimization work.
 
 ## Screenshots
 
@@ -72,6 +109,8 @@ Coffee Talk Tokyo (modern Unity)
              |
       PlayStation Vita
 ```
+
+The backport adapts the original gameplay systems to the legacy Unity runtime and uses Vita-compatible shaders, compressed textures, optimized audio and hardware-specific input handling. Recent optimizations are implemented within the Unity project and its IL2CPP pipeline.
 
 This repository is a **lightweight public project page** for progress, screenshots and eventual release information. The full proprietary Unity project, commercial game data, and licensed development SDK files are **not distributed here**.
 
