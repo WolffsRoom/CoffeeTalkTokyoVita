@@ -21,6 +21,17 @@
 </div>
 
 ---
+<h2 align="center">Coffee Talk Tokyo for PS Vita (Unofficial Fan Port) - Demo Out Now</h2>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=YMqcmsPMQFI">
+    <img src="https://img.youtube.com/vi/YMqcmsPMQFI/maxresdefault.jpg" width="85%" alt="Coffee Talk Tokyo for PS Vita - Demo Out Now">
+  </a>
+  <br><br>
+  <a href="https://www.youtube.com/watch?v=YMqcmsPMQFI">
+    <img src="https://img.shields.io/badge/YouTube-Watch%20Demo%20Trailer-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the Coffee Talk Tokyo Vita Demo Trailer on YouTube">
+  </a>
+</p>
 
 ## Contents
 
